@@ -29,8 +29,8 @@ const GAMES = [
     url: 'https://playground.google/g/X7kN7y',
     buttonText: 'Play Now on Playground',
     details:
-      'A 2D multiplayer platformer on Google Playground created by TwistedRuin3325. Four players each control a single action on one shared character through three trap-filled obstacle courses with leaderboards and IARC 12+ rating.',
-    tags: ['2D Multiplayer', 'Google Playground', 'By TwistedRuin3325'],
+      'A 2D multiplayer platformer on Google Playground created by sajidsr1. Four players each control a single action on one shared character through three trap-filled obstacle courses with leaderboards and IARC 12+ rating.',
+    tags: ['2D Multiplayer', 'Google Playground', 'By sajidsr1'],
   },
 ];
 
